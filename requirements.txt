@@ -1,0 +1,13 @@
+numpy
+scipy
+matplotlib
+scikit-learn
+fastapi
+uvicorn
+pydantic
+swagger-ui-bundle
+httpx
+pytest
+pytest-cov
+playwright
+graphviz

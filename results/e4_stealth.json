@@ -1,0 +1,430 @@
+{
+ "1d": {
+  "thresholds": {
+   "static": 0.3966690063476563,
+   "cusum": 32.51316261291504,
+   "bayes": 2.561229705810547,
+   "iforest": 0.7170991066141515
+  },
+  "curves": {
+   "static": [
+    {
+     "far": 0.812,
+     "early": 56.00000000000001,
+     "before_comp": 77.2,
+     "delay": 79.288,
+     "scale": 0.2
+    },
+    {
+     "far": 0.812,
+     "early": 69.6,
+     "before_comp": 90.0,
+     "delay": 56.1,
+     "scale": 0.3
+    },
+    {
+     "far": 0.812,
+     "early": 78.8,
+     "before_comp": 95.6,
+     "delay": 42.596,
+     "scale": 0.4
+    },
+    {
+     "far": 0.812,
+     "early": 88.4,
+     "before_comp": 99.6,
+     "delay": 30.528,
+     "scale": 0.5
+    },
+    {
+     "far": 0.812,
+     "early": 92.4,
+     "before_comp": 100.0,
+     "delay": 22.576,
+     "scale": 0.6
+    },
+    {
+     "far": 0.812,
+     "early": 98.8,
+     "before_comp": 100.0,
+     "delay": 12.848,
+     "scale": 0.8
+    },
+    {
+     "far": 0.812,
+     "early": 99.6,
+     "before_comp": 100.0,
+     "delay": 7.676,
+     "scale": 1.0
+    }
+   ],
+   "cusum": [
+    {
+     "far": 0.876,
+     "early": 84.39999999999999,
+     "before_comp": 94.8,
+     "delay": 37.312,
+     "scale": 0.2
+    },
+    {
+     "far": 0.876,
+     "early": 87.2,
+     "before_comp": 97.6,
+     "delay": 27.932,
+     "scale": 0.3
+    },
+    {
+     "far": 0.876,
+     "early": 91.2,
+     "before_comp": 99.2,
+     "delay": 22.464,
+     "scale": 0.4
+    },
+    {
+     "far": 0.876,
+     "early": 92.80000000000001,
+     "before_comp": 99.6,
+     "delay": 18.96,
+     "scale": 0.5
+    },
+    {
+     "far": 0.876,
+     "early": 94.8,
+     "before_comp": 99.6,
+     "delay": 16.296,
+     "scale": 0.6
+    },
+    {
+     "far": 0.876,
+     "early": 97.6,
+     "before_comp": 99.6,
+     "delay": 12.632,
+     "scale": 0.8
+    },
+    {
+     "far": 0.876,
+     "early": 98.4,
+     "before_comp": 100.0,
+     "delay": 10.308,
+     "scale": 1.0
+    }
+   ],
+   "bayes": [
+    {
+     "far": 0.9560000000000001,
+     "early": 68.4,
+     "before_comp": 90.0,
+     "delay": 55.728,
+     "scale": 0.2
+    },
+    {
+     "far": 0.9560000000000001,
+     "early": 88.4,
+     "before_comp": 99.2,
+     "delay": 30.132,
+     "scale": 0.3
+    },
+    {
+     "far": 0.9560000000000001,
+     "early": 97.6,
+     "before_comp": 100.0,
+     "delay": 18.884,
+     "scale": 0.4
+    },
+    {
+     "far": 0.9560000000000001,
+     "early": 98.0,
+     "before_comp": 100.0,
+     "delay": 12.856,
+     "scale": 0.5
+    },
+    {
+     "far": 0.9560000000000001,
+     "early": 98.8,
+     "before_comp": 100.0,
+     "delay": 9.92,
+     "scale": 0.6
+    },
+    {
+     "far": 0.9560000000000001,
+     "early": 100.0,
+     "before_comp": 100.0,
+     "delay": 6.708,
+     "scale": 0.8
+    },
+    {
+     "far": 0.9560000000000001,
+     "early": 100.0,
+     "before_comp": 100.0,
+     "delay": 4.896,
+     "scale": 1.0
+    }
+   ],
+   "iforest": [
+    {
+     "far": 0.8,
+     "early": 76.4,
+     "before_comp": 92.0,
+     "delay": 49.204,
+     "scale": 0.2
+    },
+    {
+     "far": 0.8,
+     "early": 91.60000000000001,
+     "before_comp": 99.2,
+     "delay": 29.26,
+     "scale": 0.3
+    },
+    {
+     "far": 0.8,
+     "early": 96.0,
+     "before_comp": 99.6,
+     "delay": 19.168,
+     "scale": 0.4
+    },
+    {
+     "far": 0.8,
+     "early": 98.8,
+     "before_comp": 100.0,
+     "delay": 13.432,
+     "scale": 0.5
+    },
+    {
+     "far": 0.8,
+     "early": 99.2,
+     "before_comp": 100.0,
+     "delay": 10.24,
+     "scale": 0.6
+    },
+    {
+     "far": 0.8,
+     "early": 99.6,
+     "before_comp": 100.0,
+     "delay": 6.296,
+     "scale": 0.8
+    },
+    {
+     "far": 0.8,
+     "early": 100.0,
+     "before_comp": 100.0,
+     "delay": 4.292,
+     "scale": 1.0
+    }
+   ]
+  }
+ },
+ "3d": {
+  "thresholds": {
+   "static": 0.39659423828125007,
+   "cusum": 27.454355239868164,
+   "bayes": 0.5000438690185547,
+   "iforest": 0.6075327176617469
+  },
+  "curves": {
+   "static": [
+    {
+     "far": 1.0679999999999998,
+     "early": 28.4,
+     "before_comp": 43.6,
+     "delay": 136.352,
+     "scale": 0.2
+    },
+    {
+     "far": 1.0679999999999998,
+     "early": 34.0,
+     "before_comp": 53.6,
+     "delay": 117.36,
+     "scale": 0.3
+    },
+    {
+     "far": 1.0679999999999998,
+     "early": 43.2,
+     "before_comp": 67.2,
+     "delay": 98.096,
+     "scale": 0.4
+    },
+    {
+     "far": 1.0679999999999998,
+     "early": 52.0,
+     "before_comp": 77.60000000000001,
+     "delay": 82.592,
+     "scale": 0.5
+    },
+    {
+     "far": 1.0679999999999998,
+     "early": 63.2,
+     "before_comp": 87.6,
+     "delay": 64.796,
+     "scale": 0.6
+    },
+    {
+     "far": 1.0679999999999998,
+     "early": 81.2,
+     "before_comp": 98.0,
+     "delay": 38.272,
+     "scale": 0.8
+    },
+    {
+     "far": 1.0679999999999998,
+     "early": 92.80000000000001,
+     "before_comp": 99.6,
+     "delay": 20.16,
+     "scale": 1.0
+    }
+   ],
+   "cusum": [
+    {
+     "far": 1.228,
+     "early": 47.199999999999996,
+     "before_comp": 72.39999999999999,
+     "delay": 89.868,
+     "scale": 0.2
+    },
+    {
+     "far": 1.228,
+     "early": 53.2,
+     "before_comp": 78.4,
+     "delay": 80.98,
+     "scale": 0.3
+    },
+    {
+     "far": 1.228,
+     "early": 67.60000000000001,
+     "before_comp": 89.2,
+     "delay": 62.52,
+     "scale": 0.4
+    },
+    {
+     "far": 1.228,
+     "early": 76.4,
+     "before_comp": 93.2,
+     "delay": 47.092,
+     "scale": 0.5
+    },
+    {
+     "far": 1.228,
+     "early": 83.6,
+     "before_comp": 96.0,
+     "delay": 36.52,
+     "scale": 0.6
+    },
+    {
+     "far": 1.228,
+     "early": 94.0,
+     "before_comp": 98.8,
+     "delay": 24.612,
+     "scale": 0.8
+    },
+    {
+     "far": 1.228,
+     "early": 96.8,
+     "before_comp": 100.0,
+     "delay": 18.332,
+     "scale": 1.0
+    }
+   ],
+   "bayes": [
+    {
+     "far": 1.024,
+     "early": 60.0,
+     "before_comp": 74.4,
+     "delay": 95.32420091324201,
+     "scale": 0.2
+    },
+    {
+     "far": 1.024,
+     "early": 84.0,
+     "before_comp": 92.0,
+     "delay": 44.39344262295082,
+     "scale": 0.3
+    },
+    {
+     "far": 1.024,
+     "early": 93.60000000000001,
+     "before_comp": 99.2,
+     "delay": 20.437751004016064,
+     "scale": 0.4
+    },
+    {
+     "far": 1.024,
+     "early": 98.0,
+     "before_comp": 100.0,
+     "delay": 11.976,
+     "scale": 0.5
+    },
+    {
+     "far": 1.024,
+     "early": 99.2,
+     "before_comp": 100.0,
+     "delay": 7.452,
+     "scale": 0.6
+    },
+    {
+     "far": 1.024,
+     "early": 100.0,
+     "before_comp": 100.0,
+     "delay": 3.904,
+     "scale": 0.8
+    },
+    {
+     "far": 1.024,
+     "early": 100.0,
+     "before_comp": 100.0,
+     "delay": 2.568,
+     "scale": 1.0
+    }
+   ],
+   "iforest": [
+    {
+     "far": 1.0759999999999998,
+     "early": 60.0,
+     "before_comp": 84.8,
+     "delay": 75.188,
+     "scale": 0.2
+    },
+    {
+     "far": 1.0759999999999998,
+     "early": 81.6,
+     "before_comp": 96.8,
+     "delay": 44.792,
+     "scale": 0.3
+    },
+    {
+     "far": 1.0759999999999998,
+     "early": 91.2,
+     "before_comp": 99.6,
+     "delay": 30.992,
+     "scale": 0.4
+    },
+    {
+     "far": 1.0759999999999998,
+     "early": 95.6,
+     "before_comp": 100.0,
+     "delay": 23.48,
+     "scale": 0.5
+    },
+    {
+     "far": 1.0759999999999998,
+     "early": 97.2,
+     "before_comp": 100.0,
+     "delay": 19.084,
+     "scale": 0.6
+    },
+    {
+     "far": 1.0759999999999998,
+     "early": 98.8,
+     "before_comp": 100.0,
+     "delay": 12.7,
+     "scale": 0.8
+    },
+    {
+     "far": 1.0759999999999998,
+     "early": 99.2,
+     "before_comp": 100.0,
+     "delay": 8.484,
+     "scale": 1.0
+    }
+   ]
+  }
+ }
+}

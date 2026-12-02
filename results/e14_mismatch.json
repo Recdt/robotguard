@@ -1,0 +1,177 @@
+{
+ "thresholds": {
+  "cusum": 32.03855895996094,
+  "bayes": 0.5162754058837891,
+  "iforest": 0.608428941003148
+ },
+ "rows": [
+  {
+   "case": "nominal",
+   "scale": 0.5,
+   "cusum": {
+    "far": 0.964,
+    "early": 73.6,
+    "before_comp": 93.60000000000001,
+    "delay": 52.392
+   },
+   "bayes": {
+    "far": 0.928,
+    "early": 97.2,
+    "before_comp": 99.2,
+    "delay": 12.364
+   },
+   "iforest": {
+    "far": 0.9560000000000001,
+    "early": 94.8,
+    "before_comp": 100.0,
+    "delay": 22.996
+   },
+   "fusion": {
+    "far": 0.9959999999999999,
+    "early": 97.2,
+    "before_comp": 99.6,
+    "delay": 13.656
+   }
+  },
+  {
+   "case": "nominal",
+   "scale": 1.0,
+   "cusum": {
+    "far": 0.964,
+    "early": 93.2,
+    "before_comp": 99.6,
+    "delay": 21.1
+   },
+   "bayes": {
+    "far": 0.928,
+    "early": 100.0,
+    "before_comp": 100.0,
+    "delay": 2.7
+   },
+   "iforest": {
+    "far": 0.9560000000000001,
+    "early": 99.2,
+    "before_comp": 100.0,
+    "delay": 8.06
+   },
+   "fusion": {
+    "far": 0.9959999999999999,
+    "early": 100.0,
+    "before_comp": 100.0,
+    "delay": 3.004
+   }
+  },
+  {
+   "case": "rotated",
+   "scale": 0.5,
+   "cusum": {
+    "far": 0.964,
+    "early": 94.39999999999999,
+    "before_comp": 99.2,
+    "delay": 17.02
+   },
+   "bayes": {
+    "far": 0.928,
+    "early": 63.6,
+    "before_comp": 99.2,
+    "delay": 63.008
+   },
+   "iforest": {
+    "far": 0.9560000000000001,
+    "early": 94.0,
+    "before_comp": 100.0,
+    "delay": 23.536
+   },
+   "fusion": {
+    "far": 0.9959999999999999,
+    "early": 91.2,
+    "before_comp": 100.0,
+    "delay": 21.776
+   }
+  },
+  {
+   "case": "rotated",
+   "scale": 1.0,
+   "cusum": {
+    "far": 0.964,
+    "early": 98.0,
+    "before_comp": 100.0,
+    "delay": 8.684
+   },
+   "bayes": {
+    "far": 0.928,
+    "early": 92.80000000000001,
+    "before_comp": 100.0,
+    "delay": 36.02
+   },
+   "iforest": {
+    "far": 0.9560000000000001,
+    "early": 99.6,
+    "before_comp": 100.0,
+    "delay": 9.748
+   },
+   "fusion": {
+    "far": 0.9959999999999999,
+    "early": 98.8,
+    "before_comp": 100.0,
+    "delay": 11.204
+   }
+  },
+  {
+   "case": "telemetry_only",
+   "scale": 0.5,
+   "cusum": {
+    "far": 0.964,
+    "early": 92.80000000000001,
+    "before_comp": 99.6,
+    "delay": 20.784
+   },
+   "bayes": {
+    "far": 0.928,
+    "early": 9.6,
+    "before_comp": 17.2,
+    "delay": 338.41129032258067
+   },
+   "iforest": {
+    "far": 0.9560000000000001,
+    "early": 75.2,
+    "before_comp": 94.39999999999999,
+    "delay": 47.468
+   },
+   "fusion": {
+    "far": 0.9959999999999999,
+    "early": 86.4,
+    "before_comp": 99.2,
+    "delay": 28.3
+   }
+  },
+  {
+   "case": "telemetry_only",
+   "scale": 1.0,
+   "cusum": {
+    "far": 0.964,
+    "early": 98.0,
+    "before_comp": 100.0,
+    "delay": 11.416
+   },
+   "bayes": {
+    "far": 0.928,
+    "early": 10.0,
+    "before_comp": 19.2,
+    "delay": 308.1925925925926
+   },
+   "iforest": {
+    "far": 0.9560000000000001,
+    "early": 91.60000000000001,
+    "before_comp": 99.6,
+    "delay": 24.86
+   },
+   "fusion": {
+    "far": 0.9959999999999999,
+    "early": 94.8,
+    "before_comp": 99.6,
+    "delay": 16.128
+   }
+  }
+ ]
+}

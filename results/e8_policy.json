@@ -1,0 +1,61 @@
+{
+ "none": {
+  "mal_requests": 63,
+  "mal_success": 63,
+  "legit_requests": 1583,
+  "legit_blocked": 0,
+  "campaigns": 572,
+  "n_compromised": 74,
+  "compromised": 12.937062937062937
+ },
+ "biba": {
+  "mal_requests": 63,
+  "mal_success": 20,
+  "legit_requests": 1583,
+  "legit_blocked": 0,
+  "campaigns": 572,
+  "n_compromised": 34,
+  "compromised": 5.944055944055944
+ },
+ "biba+u": {
+  "mal_requests": 63,
+  "mal_success": 13,
+  "legit_requests": 1583,
+  "legit_blocked": 440,
+  "campaigns": 572,
+  "n_compromised": 28,
+  "compromised": 4.895104895104895
+ },
+ "sweep": [
+  {
+   "hold": 0,
+   "mal": 31.3953488372093,
+   "legit": 0.0,
+   "comp": 6.4655172413793105
+  },
+  {
+   "hold": 15,
+   "mal": 29.487179487179485,
+   "legit": 9.252217997465145,
+   "comp": 6.25
+  },
+  {
+   "hold": 30,
+   "mal": 21.333333333333332,
+   "legit": 18.13570069752695,
+   "comp": 4.91283676703645
+  },
+  {
+   "hold": 60,
+   "mal": 20.634920634920636,
+   "legit": 27.79532533164877,
+   "comp": 4.895104895104895
+  },
+  {
+   "hold": 120,
+   "mal": 18.181818181818183,
+   "legit": 41.829652996845425,
+   "comp": 4.990019960079841
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Віртуальні середовища
+.venv/
+venv/
+env/
+
+# Тести та покриття
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Бази даних SQLite (створюються під час запуску сервера і демо)
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+*.db
+
+# Локальні налаштування та секрети
+.env
+.env.*
+
+# IDE та ОС
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Тимчасові файли Office (якщо відкривали документи з теки)
+~$*

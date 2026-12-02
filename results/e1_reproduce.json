@@ -1,0 +1,44 @@
+{
+ "static_0.05": {
+  "campaigns": 253,
+  "early": 15.0,
+  "compromised": 51.0,
+  "fpr": 0.0,
+  "ttd": 133.5
+ },
+ "cusum_0.05": {
+  "campaigns": 345,
+  "early": 100.0,
+  "compromised": 0.0,
+  "fpr": 2.43,
+  "ttd": 1.4
+ },
+ "static_0.1": {
+  "campaigns": 298,
+  "early": 66.8,
+  "compromised": 4.0,
+  "fpr": 0.02,
+  "ttd": 56.6
+ },
+ "cusum_0.1": {
+  "campaigns": 343,
+  "early": 100.0,
+  "compromised": 0.0,
+  "fpr": 0.27,
+  "ttd": 5.2
+ },
+ "static_0.15": {
+  "campaigns": 328,
+  "early": 93.9,
+  "compromised": 0.0,
+  "fpr": 0.61,
+  "ttd": 18.8
+ },
+ "cusum_0.15": {
+  "campaigns": 337,
+  "early": 98.8,
+  "compromised": 0.0,
+  "fpr": 0.05,
+  "ttd": 11.9
+ }
+}

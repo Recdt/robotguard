@@ -1,0 +1,16 @@
+_______________ coverage: platform linux, python 3.13.18-final-0 _______________
+
+Name                      Stmts   Miss  Cover
+---------------------------------------------
+app/__init__.py               0      0   100%
+app/db.py                    57      0   100%
+app/engine.py                41      0   100%
+app/main.py                 253     16    94%
+robotguard/__init__.py        0      0   100%
+robotguard/analytics.py      29      0   100%
+robotguard/legacy.py         55      2    96%
+robotguard/model.py         248     26    90%
+robotguard/openloop.py       93      0   100%
+---------------------------------------------
+TOTAL                       776     44    94%
+43 passed in 16.56s
